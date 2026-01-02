@@ -1,0 +1,25 @@
+Machine Learning Engineer
+
+We are seeking a talented Machine Learning Engineer to join our AI team. The ideal candidate will have experience building and deploying ML models at scale.
+
+Responsibilities:
+- Design, develop, and deploy machine learning models for production environments
+- Build data pipelines for training and inference
+- Optimize model performance and scalability
+- Collaborate with data scientists and engineers to implement ML solutions
+- Monitor and maintain deployed models
+
+Requirements:
+- 3+ years of experience in machine learning or related field
+- Strong programming skills in Python
+- Experience with ML frameworks (TensorFlow, PyTorch, scikit-learn)
+- Knowledge of MLOps practices and tools
+- Experience with cloud platforms (AWS, GCP, or Azure)
+- Familiarity with containerization (Docker, Kubernetes)
+- Strong understanding of data structures and algorithms
+- Excellent problem-solving and communication skills
+
+Preferred:
+- Experience with LLMs and NLP
+- Knowledge of distributed computing
+- Contributions to open-source ML projects
